@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Civic Ward Portal - "My Ward, My Pride"
+
+A digital initiative to connect citizens with their local ward representatives for a better, cleaner, and safer community. This portal allows citizens to register complaints, track their status, and view development updates, while providing authorities with tools to manage and resolve issues efficiently.
+
+## Features
+
+### For Citizens
+
+- **Complaint Registration**: Easy submission with location and photo evidence.
+- **Real-time Tracking**: Monitor the status of complaints from pending to resolution.
+- **Dashboard**: View personal history and ward statistics.
+- **Nagarsevak Profile**: Connect with elected representatives.
+
+### For Authorities
+
+- **Action Center**: Official dashboard to view assigned complaints.
+- **Workflow Management**: Update status, add remarks, and upload resolution proof.
+
+### For Admin
+
+- **System Overview**: Monitor platform usage and department performance.
+- **User & Department Management**: Configure roles and SLAs.
+
+## Tech Stack
+
+- **Frontend**: Next.js 15 (App Router), Tailwind CSS v4, Shadcn UI
+- **Backend**: Supabase (PostgreSQL, Auth, Storage)
+- **Language**: TypeScript
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Node.js 18+
+- Supabase Project
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1.  Clone the repository:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+    ```bash
+    git clone https://github.com/your-username/civic-ward-portal.git
+    cd civic-ward-portal
+    ```
 
-## Learn More
+2.  Install dependencies:
 
-To learn more about Next.js, take a look at the following resources:
+    ```bash
+    npm install
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3.  Configure Environment Variables:
+    Create a `.env.local` file:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+    ```env
+    NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+    NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+    ```
 
-## Deploy on Vercel
+4.  Run the development server:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+    ```bash
+    npm run dev
+    ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+    Open [http://localhost:3000](http://localhost:3000) with your browser.
+
+## Deployment
+
+Refer to [DEPLOYMENT_GUIDE.md](./DEPLOYMENT_GUIDE.md) for detailed instructions on deploying to Vercel.

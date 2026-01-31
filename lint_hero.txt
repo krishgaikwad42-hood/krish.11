@@ -1,0 +1,59 @@
+
+> civic-ward-portal@0.1.0 lint
+> eslint
+
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\app\complaints\track\[id]\page.tsx
+    2:8   warning  'Image' is defined but never used                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+    7:10  warning  'Button' is defined but never used                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+    8:29  warning  'CheckCircle2' is defined but never used                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+   77:57  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+   77:73  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  192:46  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\app\complaints\track\page.tsx
+  7:18  warning  'MapPin' is defined but never used      @typescript-eslint/no-unused-vars
+  7:26  warning  'Calendar' is defined but never used    @typescript-eslint/no-unused-vars
+  7:36  warning  'ArrowRight' is defined but never used  @typescript-eslint/no-unused-vars
+  7:48  warning  'X' is defined but never used           @typescript-eslint/no-unused-vars
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\app\dashboard\authority\complaints\[id]\page.tsx
+   7:35  warning  'Calendar' is defined but never used                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  71:46  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\app\dashboard\authority\complaints\page.tsx
+  47:31  warning  'error' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\app\dashboard\authority\page.tsx
+   61:46   error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  127:135  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  127:173  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\app\dashboard\page.tsx
+  114:30  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\components\auth\otp-login-form.tsx
+  46:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  87:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\components\auth\profile-form.tsx
+   65:23  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  147:31  warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+  156:31  warning  'e' is defined but never used             @typescript-eslint/no-unused-vars
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\components\complaints\complaint-form.tsx
+   33:58  error    Unexpected any. Specify a different type                                                                           @typescript-eslint/no-explicit-any
+   59:8   warning  React Hook React.useEffect has a missing dependency: 'supabase'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  136:25  error    Unexpected any. Specify a different type                                                                           @typescript-eslint/no-explicit-any
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\components\dashboard\authority\update-complaint-form.tsx
+  32:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\components\landing\hero.tsx
+  77:33  error  'Activity' is not defined  react/jsx-no-undef
+
+C:\Users\rajan\Downloads\Krish\civic-ward-portal\src\components\shared\footer.tsx
+  23:15  error  Do not use an `<a>` element to navigate to `/complaints/track/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages  @next/next/no-html-link-for-pages
+
+Γ£û 28 problems (14 errors, 14 warnings)
+
