@@ -1,6 +1,11 @@
 # Civic Ward Portal - "My Ward, My Pride"
 
-A digital initiative to connect citizens with their local ward representatives for a better, cleaner, and safer community. This portal allows citizens to register complaints, track their status, and view development updates, while providing authorities with tools to manage and resolve issues efficiently.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkrishgaikwad42-hood%2Fkrish.11&env=NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=master&repo=krishgaikwad42-hood/krish.11)
+
+### 🔗 [Click Here for Live Demo](https://5643440080e7c569-206-84-234-47.serveousercontent.com) (Temporary)
+
+A digital initiative to connect citizens with their local ward representatives for a better, cleaner, and safer community.
 
 ## Features
 
